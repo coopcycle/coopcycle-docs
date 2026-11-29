@@ -49,7 +49,7 @@ If you need to remove a Time Slot click the <i class="fas fa-times"></i> button 
 
 **As soon as possible (ASAP)**<br>
 This option works best when the delivery opening hours of the business is set in a single Time Slot. See the above image, e.g. `9:00 AM - 12:00 PM`.
-This option allows the customer to place an order to be delivered as quickly as possible. Go to [Prepration](../product-settings/preparation.md) to check how the **ASAP** times are configured.
+This option allows the customer to place an order to be delivered as quickly as possible. Go to [Preparation](../product-settings/preparation.md) to check how the **ASAP** times are configured.
 See images below for **ASAP** delivery times examples:
 
 | Cart                                                                                         | Popup                                                                                          |
@@ -57,7 +57,7 @@ See images below for **ASAP** delivery times examples:
 | [![](/assets/images/ASAPTimesCart.png)](/assets/images/ASAPTimesCart.png){:target="\_blank"} | [![](/assets/images/ASAPTimesPopup.png)](/assets/images/ASAPTimesPopup.png){:target="\_blank"} |
 
 **Time slot**<br>
-This option works best when you create multiple time slots within the delivery opening hours of the business. Se image below:
+This option works best when you create multiple time slots within the delivery opening hours of the business. See image below:
 
 [![](/assets/images/multipleDeliveryTimeSlots.png)](/assets/images/multipleDeliveryTimeSlots.png){:target="\_blank"}
 
