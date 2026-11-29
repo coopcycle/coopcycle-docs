@@ -21,7 +21,7 @@ If checked ☑️ it allows customers to place orders without paying.
 Only customers accounts who are enabled to request quotes can place a quote. See here for how to enable quoting customers.
 </div>
 
-### **Enable desposit-refund system.** {#deposit-refund}
+### **Enable deposit-refund system.** {#deposit-refund}
 When this option is checked ☑️ you will find a new setting under <strong>More options ▼</strong> on the restaurant Product Navigation Menu.
 
 ![](/assets/images/enableDepositMoreOptionsDepRefund.png)
