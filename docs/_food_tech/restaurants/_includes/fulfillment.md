@@ -100,7 +100,7 @@ If **Day(s)** is set to `1` the first available delivery time will always be dis
 | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | [![](/assets/images/additionalDelay1Day.png)](/assets/images/additionalDelay1Day.png){:target="\_blank"} | [![](/assets/images/additionalDelay2Days.png)](/assets/images/additionalDelay2Days.png){:target="\_blank"} |
 
-If **Hour(s)** is set to `1` the first available delivery time will always be displayed as +1 day from the current day. See images below (these screenshots were taken at 13:00. The extra time after o'clock is the delivery and preparation times):
+If **Hour(s)** is set to `1` the first available delivery time will always be displayed as +1 hour from the current time. See images below (these screenshots were taken at 13:00. The extra time after 13:00 is the combined delivery and preparation time):
 
 | Delay: 1 Hour                                                                                              | Delay: 2 Hours                                                                                               |
 | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
