@@ -49,7 +49,7 @@ If you need to remove a Time Slot click the <i class="fas fa-times"></i> button 
 
 **As soon as possible (ASAP)**<br>
 This option works best when the delivery opening hours of the business is set in a single Time Slot. See the above image, e.g. `9:00 AM - 12:00 PM`.
-This option allows the customer to place an order to be delivered as quickly as possible. Go to [Prepration](../product-settings/preparation.md) to check how the **ASAP** times are configured.
+This option allows the customer to place an order to be delivered as quickly as possible. Go to [Preparation](../product-settings/preparation.md) to check how the **ASAP** times are configured.
 See images below for **ASAP** delivery times examples:
 
 | Cart                                                                                         | Popup                                                                                          |
@@ -57,7 +57,7 @@ See images below for **ASAP** delivery times examples:
 | [![](/assets/images/ASAPTimesCart.png)](/assets/images/ASAPTimesCart.png){:target="\_blank"} | [![](/assets/images/ASAPTimesPopup.png)](/assets/images/ASAPTimesPopup.png){:target="\_blank"} |
 
 **Time slot**<br>
-This option works best when you create multiple time slots within the delivery opening hours of the business. Se image below:
+This option works best when you create multiple time slots within the delivery opening hours of the business. See image below:
 
 [![](/assets/images/multipleDeliveryTimeSlots.png)](/assets/images/multipleDeliveryTimeSlots.png){:target="\_blank"}
 
@@ -100,7 +100,7 @@ If **Day(s)** is set to `1` the first available delivery time will always be dis
 | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | [![](/assets/images/additionalDelay1Day.png)](/assets/images/additionalDelay1Day.png){:target="\_blank"} | [![](/assets/images/additionalDelay2Days.png)](/assets/images/additionalDelay2Days.png){:target="\_blank"} |
 
-If **Hour(s)** is set to `1` the first available delivery time will always be displayed as +1 day from the current day. See images below (these screenshots were taken at 13:00. The extra time after o'clock is the delivery and preparation times):
+If **Hour(s)** is set to `1` the first available delivery time will always be displayed as +1 hour from the current time. See images below (these screenshots were taken at 13:00. The extra time after 13:00 is the combined delivery and preparation time):
 
 | Delay: 1 Hour                                                                                              | Delay: 2 Hours                                                                                               |
 | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |

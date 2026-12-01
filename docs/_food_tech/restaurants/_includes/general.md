@@ -9,11 +9,7 @@ This is how the name of the restaurant will be displayed to customers.
 
 ### **Type of business** `not-public`<br>
 
-You will see two top-level categories, **Store** and **Food establishment**.
-
-Any type of business selected under either category is not shown on the homepage of the Restaurant/Shop. 
-
-What **Type of buiness** does, is place the Business under the **Store** or **Restaurant** section on the home page of the CoopCycle platform.
+A list of categories for different types of stores and restaurants. The category chosen is not shown on the homepage of the Restaurant/Shop.
 
 ### **Address field** `public`<br>
 Write here the physical address of the business.<br>
