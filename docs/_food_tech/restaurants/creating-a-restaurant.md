@@ -87,23 +87,19 @@ In the Restaurant **Payment** section on CoopCycle click the **Connect with Stri
 
 [![Stripe](/assets/images/stripeTest.png)](/assets/images/stripeTest.png){:target="\_blank"}
 
-This will open a Stripe website where at the very top it will specify **Development Mode**, this means you are connecting the Stripe account in **TEST** mode.
-You sould see the logo, name and email of your Coop on that page.
-Most importantly, you should see a **Switch account** drop-down menu where the first option will be your Coop and the other options are the Stripe sub-account/s. Select the Restaurant account.<br>
+This will open a Stripe website where it will say Sandbox next to your Coop name, this means you are connecting the Stripe account in **TEST** mode.
+You sould see the name of your Coop on that page.
+Most importantly, you should see a list of Restaurants you have setup in CoopCycle with radio buttons. Select the intended Restaurant account, then click on Connect. If everything works correctly, you should be redirected back to the restaurant settings page in CoopCycle.<br>
 
-<span class="badge badge-warning">ALERT:</span><span> If you don't see the <strong>Switch account</strong> drop-down menu and instead you are prompted into filling in details of the Restaurant, this means you are not logged in the Coop's Stripe account. On the same page, click on the **Log in** link on the top-right of the page in order to log in your Coop Stripe account and the page will refresh and you will be able to select the Restaurant sub-account from the drop-down menu.
+<span class="badge badge-warning">ALERT:</span><span> If you don't see the list of restaurant accounts and instead you are prompted into filling in details of the Restaurant, this means you are not logged in the Coop's Stripe account. Log into your Coop Stripe account and try the step above again.
 
-[![Stripe Choose Resto](/assets/images/stripeTestChooseResto.png)](/assets/images/stripeTestChooseResto.png){:target="\_blank"}
-
-Once you click on the restaurant from the drop-down menu the website page will refresh and below the drop-down menu now you'll see a **Connect my Stripe account** blue button. Click on it and the restaurant platform account will be linked to the Test Stripe account and you will be redirect to the restaurant's account on the platform where you will see the following message in green at the top: **Stripe account connected successfully**.
-
-[![Stripe Connect Test Account](/assets/images/connectMyStripeAccountButton.png)](/assets/images/connectMyStripeAccountButton.png){:target="\_blank"}
+[![Stripe Choose Resto](/assets/images/Stripe_OAuth.png)](/assets/images/Stripe_OAuth.png){:target="\_blank"}
 
 ### Connecting LIVE mode
 
 In the Payment section click the **Connect with Stripe** button. _Where the Test row is you should see a green checkmark_ ✔️ _instead of the blue button._
 
-A very similar Stripe website will open. You will notice the **Development Mode** banner is no longer there. The drop-down menu will already show selected the restaurant and you have to simply click on the **Connect my Stripe account** blue button.
+A very similar Stripe website will open. You will notice that "Sandbox" no longer appears after your Coop name. The list should already have selected the restaurant and you just need to click the Connect button.
 
 If the connection was succesful you will be redirect to the restaurant's account on the platform where you will see the following message in green at the top: **Stripe account connected successfully**.
 
