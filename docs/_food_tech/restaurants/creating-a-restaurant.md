@@ -65,6 +65,10 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
    [![Stripe Invite Resto Manager](/assets/images/Stripe_New_Member_Details.png)](/assets/images/Stripe_New_Member_Details.png){:target="\_blank"}<br>
 
+7. Activate Stripe Connect. In the panel on the left, expand the **More** section, and click on Connect, then Get Started. In the pop up modal, choose the left option "Your merchants collect payments directly", and then continue to setup Connect using the guide in the bottom-right corner.<br>
+
+   [![Stripe Connect Activation](/assets/images/Setup_Stripe_Connect.png)](/assets/images/Setup_Stripe_Connect.png){:target="\_blank"}<br>
+
 Now you can proceed with connecting the Restaurant on CoopCycle to the Restaurant Stripe account you've just activated.
 
 ### Connecting TEST mode
