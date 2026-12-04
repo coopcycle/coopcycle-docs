@@ -43,7 +43,7 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
    [![Sripe New Account Add](/assets/images/Create_New_Stripe.png)](/assets/images/Create_New_Stripe.png){:target="\_blank"}<br>
 
-3. Make sure you choose the right hand option **Create a separate account** in the popup modal.
+3. Make sure you choose the right hand option **Create a separate account** in the popup modal.<br>
 
    [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
 
@@ -51,7 +51,13 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
    [![Stripe Resto Account Name](/assets/images/stripeRestoAccountName.png)](/assets/images/stripeRestoAccountName.png){:target="\_blank"}<br>
 
-5. In the top-left corner click on **Activate your account** and follow the steps to fill in the Restaurant account details required by Stripe.<br>
+5. Follow the steps in the Setup Guide in the bottom-right corner. There may be additional steps depending on what options you selected previously during the account creation process. You will need information about the business including the legal name, registered address, business structure, owner's details.<br>
+
+<span class="badge badge-info">INFO:</span><span> It may be easier to give the restaurant owner or manager access to fill in these details. The method to do this is described in a later step.</span><br>
+
+   [![Stripe Setup Account](/assets/images/Stripe_Setup_Guide.png)](/assets/images/Stripe_Setup_Guide.png){:target="\_blank"}<br>
+
+6. In the top-left corner click on **Activate your account** and follow the steps to fill in the Restaurant account details required by Stripe.<br>
 
    [![Stripe Activate Account](/assets/images/stripeActivateAccount.png)](/assets/images/stripeActivateAccount.png){:target="\_blank"}<br>
 
