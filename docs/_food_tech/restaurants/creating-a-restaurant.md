@@ -53,7 +53,7 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
 5. Follow the steps in the Setup Guide in the bottom-right corner. There may be additional steps depending on what options you selected previously during the account creation process. You will need information about the business including the legal name, registered address, business structure, owner's details.<br>
 
-<span class="badge badge-info">INFO:</span><span> It may be easier to give the restaurant owner or manager access to fill in these details. The method to do this is described in a later step.</span><br>
+<span class="badge badge-info">TIP:</span><span> It may be easier to give the restaurant owner or manager access to fill in these details. The method to do this is described in the next step.</span><br>
 
    [![Stripe Setup Account](/assets/images/Stripe_Setup_Guide.png)](/assets/images/Stripe_Setup_Guide.png){:target="\_blank"}<br>
 
