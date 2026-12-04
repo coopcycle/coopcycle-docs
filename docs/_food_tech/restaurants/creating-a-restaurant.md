@@ -39,15 +39,19 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
 1. [Log in](https://dashboard.stripe.com/login) on the Coop Stripe account.<br>
 
-2. Create the Restaurant Stripe account from within the Coop's Stripe account by clicking on the drop-down menu on the top-left corner where you see your Coop's name and click on **New account**.<br>
+2. Create the Restaurant Stripe account from within the Coop's Stripe account by clicking on the drop-down menu on the top-left corner where you see your Coop's name and click on **Create**, then **Create Account**.<br>
 
-   [![Sripe New Account Add](/assets/images/stripeNewAccount.png)](/assets/images/stripeNewAccount.png){:target="\_blank"}<br>
+   [![Sripe New Account Add](/assets/images/Create_New_Stripe.png)](/assets/images/Create_New_Stripe.png){:target="\_blank"}<br>
 
-3. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
+3. Make sure you choose the right hand option **Create a separate account** in the popup modal.
+
+   [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
+
+4. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
 
    [![Stripe Resto Account Name](/assets/images/stripeRestoAccountName.png)](/assets/images/stripeRestoAccountName.png){:target="\_blank"}<br>
 
-4. In the top-left corner click on **Activate your account** and follow the steps to fill in the Restaurant account details required by Stripe.<br>
+5. In the top-left corner click on **Activate your account** and follow the steps to fill in the Restaurant account details required by Stripe.<br>
 
    [![Stripe Activate Account](/assets/images/stripeActivateAccount.png)](/assets/images/stripeActivateAccount.png){:target="\_blank"}<br>
 
