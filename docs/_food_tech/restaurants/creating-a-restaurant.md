@@ -69,6 +69,16 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
    [![Stripe Connect Activation](/assets/images/Setup_Stripe_Connect.png)](/assets/images/Setup_Stripe_Connect.png){:target="\_blank"}<br>
 
+   [![Stripe Connect Activation](/assets/images/Connect_payments_setup.png)](/assets/images/Connect_payments_setup.png){:target="\_blank"}<br>
+
+8. Enable OAuth to allow the CoopCycle integration to connect to Stripe. You must do this for both the sandbox and the live account separately in your Coop account. Go to the Settings page (top right gear icon) and click on Connect in the **Product Settings** section. Then on the next page click on **Onboarding Options**. In the OAuth tab, toggle on "OAuth for Stripe Dashboard accounts" and add the callback URI (https://{coop}.coopcycle.org/stripe/connect/standard).
+
+   [![Stripe Connect OAuth Activation](/assets/images/Stripe_Connect_Settings.png)](/assets/images/Stripe_Connect_Settings.png){:target="\_blank"}<br>
+
+   [![Stripe Connect OAuth Activation](/assets/images/Stripe_Connect_Onboarding.png)](/assets/images/Stripe_Connect_Onboarding.png){:target="\_blank"}<br>
+
+   [![Stripe Connect OAuth Activation](/assets/images/Connect_OAuth_enable.png)](/assets/images/Connect_OAuth_enable.png){:target="\_blank"}<br>
+
 Now you can proceed with connecting the Restaurant on CoopCycle to the Restaurant Stripe account you've just activated.
 
 ### Connecting TEST mode
