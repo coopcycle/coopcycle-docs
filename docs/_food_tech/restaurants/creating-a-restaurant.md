@@ -57,14 +57,6 @@ If your are here, it means you have already set up your <strong>Coop's Stripe ac
 
    [![Stripe Setup Account](/assets/images/Stripe_Setup_Guide.png)](/assets/images/Stripe_Setup_Guide.png){:target="\_blank"}<br>
 
-6. In the top-left corner click on **Activate your account** and follow the steps to fill in the Restaurant account details required by Stripe.<br>
-
-   [![Stripe Activate Account](/assets/images/stripeActivateAccount.png)](/assets/images/stripeActivateAccount.png){:target="\_blank"}<br>
-
-<span class="badge badge-info">INFO:</span><span> Request to the Restaurant owner the correct information as in this guide only the Coop can fill in these details on Stripe. After it's all set up you will be able to transfer ownership of the Stripe account to the Restaurant.</span><br>
-
-After you've completed the activation of the account you should see the Restaurant name in the top-left drop-down menu under the Coop's name (the same place where you added a **New account**). We call this a "sub-account" because the ownership of the account belongs to the restaurant owner and not the Coop.<br>
-
 Now you can proceed with connecting the Restaurant on CoopCycle to the Restaurant Stripe sub-account you've just activated.
 
 ### Connecting TEST mode
