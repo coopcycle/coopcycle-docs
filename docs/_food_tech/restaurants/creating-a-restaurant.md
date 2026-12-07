@@ -37,29 +37,33 @@ nav_order: 1
 If you are here, it means you have already set up your <strong>Coop's Stripe account</strong>. If that's not the case, please proceed by doing this <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>. You will not be able to follow the steps in this guide unless your coop has it's own Stripe account.
 </div>
 
-1. [Log in](https://dashboard.stripe.com/login) on the Coop Stripe account.<br>
+1. If the restaurant already has a Stripe account, you can use the toggle below to allow them to set up the Stripe account themselves. In this case, you just need to create an account for them on CoopCycle and enable the setting below. They will then have to follow step 8 onwards, unless they already have Connect enabled with OAuth onboarding, in which case they can skip to the next section **Connecting TEST mode**.
 
-2. Create the Restaurant Stripe account from within the Coop's Stripe account by clicking on the drop-down menu on the top-left corner where you see your Coop's name and click on **Create**, then **Create Account**.<br>
+   [![Existing Stripe Account](/assets/images/Stripe-enable-restaurant-own-account.png)](/assets/images/Stripe-enable-restaurant-own-account.png){:target="\_blank"}<br>
+
+2. [Log in](https://dashboard.stripe.com/login) on the Coop Stripe account.<br>
+
+3. Create the Restaurant Stripe account from within the Coop's Stripe account by clicking on the drop-down menu on the top-left corner where you see your Coop's name and click on **Create**, then **Create Account**.<br>
 
    [![Sripe New Account Add](/assets/images/Create_New_Stripe.png)](/assets/images/Create_New_Stripe.png){:target="\_blank"}<br>
 
-3. Make sure you choose the right hand option **Create a separate account** in the popup modal.<br>
+4. Make sure you choose the right hand option **Create a separate account** in the popup modal.<br>
 
    [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
 
 <span class="badge badge-warning">ALERT:</span><span> Choosing the wrong option in this step will make the next steps result in confusing and unexpected behaviour in Stripe. It will also allow the restaurant owner to make changes to your coop's Stripe account!</span>
 
-4. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
+5. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
 
    [![Stripe Resto Account Name](/assets/images/stripeRestoAccountName.png)](/assets/images/stripeRestoAccountName.png){:target="\_blank"}<br>
 
-5. Follow the steps in the Setup Guide in the bottom-right corner. There may be additional steps depending on what options you selected previously during the account creation process. You will need information about the business including the legal name, registered address, business structure, owner's details.<br>
+6. Follow the steps in the Setup Guide in the bottom-right corner. There may be additional steps depending on what options you selected previously during the account creation process. You will need information about the business including the legal name, registered address, business structure, owner's details.<br>
 
 <span class="badge badge-info">TIP:</span><span> It may be easier to give the restaurant owner or manager access to fill in these details. The method to do this is described in the next step.</span><br>
 
    [![Stripe Setup Account](/assets/images/Stripe_Setup_Guide.png)](/assets/images/Stripe_Setup_Guide.png){:target="\_blank"}<br>
 
-6. Add the restaurant owner/manager to the Stripe Account. You can send an invite to their email from the **Team and security** page in Settings (gear icon in top right). Click on **Add member** and fill in the restaurant's email address. You will need to give them Administrator privileges to be able to edit sensitive information about their business.<br>
+7. Add the restaurant owner/manager to the Stripe Account. You can send an invite to their email from the **Team and security** page in Settings (gear icon in top right). Click on **Add member** and fill in the restaurant's email address. You will need to give them Administrator privileges to be able to edit sensitive information about their business.<br>
 
    [![Stripe Invite Resto Manager](/assets/images/Stripe_Settings_Page_Team.png)](/assets/images/Stripe_Settings_Page_Team.png){:target="\_blank"}<br>
 
@@ -67,13 +71,13 @@ If you are here, it means you have already set up your <strong>Coop's Stripe acc
 
    [![Stripe Invite Resto Manager](/assets/images/Stripe_New_Member_Details.png)](/assets/images/Stripe_New_Member_Details.png){:target="\_blank"}<br>
 
-7. Activate Stripe Connect. In the panel on the left, expand the **More** section, and click on Connect, then Get Started. In the pop up modal, choose the left option "Your merchants collect payments directly", and then continue to setup Connect using the guide in the bottom-right corner.<br>
+8. Activate Stripe Connect. In the panel on the left, expand the **More** section, and click on Connect, then Get Started. In the pop up modal, choose the left option "Your merchants collect payments directly", and then continue to setup Connect using the guide in the bottom-right corner.<br>
 
    [![Stripe Connect Activation](/assets/images/Setup_Stripe_Connect.png)](/assets/images/Setup_Stripe_Connect.png){:target="\_blank"}<br>
 
    [![Stripe Connect Activation](/assets/images/Connect_payments_setup.png)](/assets/images/Connect_payments_setup.png){:target="\_blank"}<br>
 
-8. Enable OAuth to allow the CoopCycle integration to connect to Stripe. You must do this for both the sandbox and the live account separately in your Coop account. Go to the Settings page (top right gear icon) and click on Connect in the **Product Settings** section. Then on the next page click on **Onboarding Options**. In the OAuth tab, toggle on "OAuth for Stripe Dashboard accounts" and add the callback URI (https://{coop}.coopcycle.org/stripe/connect/standard).
+9. Enable OAuth to allow the CoopCycle integration to connect to Stripe. You must do this for both the sandbox and the live account separately in your Coop account. Go to the Settings page (top right gear icon) and click on Connect in the **Product Settings** section. Then on the next page click on **Onboarding Options**. In the OAuth tab, toggle on "OAuth for Stripe Dashboard accounts" and add the callback URI (https://{coop}.coopcycle.org/stripe/connect/standard).
 
    [![Stripe Connect OAuth Activation](/assets/images/Stripe_Connect_Settings.png)](/assets/images/Stripe_Connect_Settings.png){:target="\_blank"}<br>
 
