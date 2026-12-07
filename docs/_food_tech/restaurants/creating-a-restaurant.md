@@ -34,7 +34,7 @@ nav_order: 1
 ## Creating a Restaurant Stripe account
 
 <div class="alert mt-3 alert-primary" role="alert">
-If your are here, it means you have already set up your <strong>Coop's Stripe account</strong>.<br>If that's not the case, please proceed by doing the aforementioned <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>.
+If you are here, it means you have already set up your <strong>Coop's Stripe account</strong>.<br>If that's not the case, please proceed by doing this <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>. You will not be able to follow the steps in this guide unless your coop has it's own Stripe account.
 </div>
 
 1. [Log in](https://dashboard.stripe.com/login) on the Coop Stripe account.<br>
