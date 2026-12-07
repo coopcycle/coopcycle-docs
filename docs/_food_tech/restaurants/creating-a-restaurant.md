@@ -37,7 +37,7 @@ nav_order: 1
 If you are here, it means you have already set up your <strong>Coop's Stripe account</strong>. If that's not the case, please proceed by doing this <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>. You will not be able to follow the steps in this guide unless your coop has it's own Stripe account.
 </div>
 
-1. If the restaurant already has a Stripe account, you can use the toggle below to allow them to set up the Stripe account themselves. In this case, you just need to create an account for them on CoopCycle and enable the setting below. They will then have to follow step 8 onwards, unless they already have Connect enabled with OAuth onboarding, in which case they can skip to the next section **Connecting TEST mode**.
+1. If the restaurant already has a Stripe account, you can use the toggle below to allow them to set up the Stripe account themselves. In this case, you just need to create an account for them on CoopCycle and enable the setting below. They will then have to follow step 8 onwards, unless they already have Connect enabled with OAuth onboarding, in which case they can skip to connecting test mode.
 
    [![Existing Stripe Account](/assets/images/Stripe-enable-restaurant-own-account.png)](/assets/images/Stripe-enable-restaurant-own-account.png){:target="\_blank"}<br>
 
