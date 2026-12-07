@@ -45,11 +45,11 @@ If you are here, it means you have already set up your <strong>Coop's Stripe acc
 
 3. Create the Restaurant Stripe account from within the Coop's Stripe account by clicking on the drop-down menu on the top-left corner where you see your Coop's name and click on **Create**, then **Create Account**.<br>
 
-   [![Sripe New Account Add](/assets/images/Create_New_Stripe.png)](/assets/images/Create_New_Stripe.png){:target="\_blank"}<br>
+   [![Stripe New Account Add](/assets/images/Create_New_Stripe.png)](/assets/images/Create_New_Stripe.png){:target="\_blank"}<br>
 
 4. Make sure you choose the right hand option **Create a separate account** in the popup modal.<br>
 
-   [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
+   [![Stripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
 
 <span class="badge badge-warning">ALERT:</span><span> Choosing the wrong option in this step will make the next steps result in confusing and unexpected behaviour in Stripe. It will also allow the restaurant owner to make changes to your coop's Stripe account!</span>
 
@@ -91,7 +91,7 @@ Now you can proceed with connecting the Restaurant on CoopCycle to the Restauran
 
 In the Restaurant **Payment** section on CoopCycle click the **Connect with Stripe** button.<br>
 
-   [![Stripe](/assets/images/stripeTest.png)](/assets/images/stripeTest.png){:target="\_blank"}
+   [![Stripe Connect](/assets/images/stripeTest.png)](/assets/images/stripeTest.png){:target="\_blank"}
 
 This will open a Stripe website where it will say Sandbox next to your Coop name, this means you are connecting the Stripe account in **TEST** mode.
 You sould see the name of your Coop on that page.
