@@ -34,7 +34,7 @@ nav_order: 1
 ## Creating a Restaurant Stripe account
 
 <div class="alert mt-3 alert-primary" role="alert">
-If you are here, it means you have already set up your <strong>Coop's Stripe account</strong>.<br>If that's not the case, please proceed by doing this <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>. You will not be able to follow the steps in this guide unless your coop has it's own Stripe account.
+If you are here, it means you have already set up your <strong>Coop's Stripe account</strong>. If that's not the case, please proceed by doing this <a href="/en/payment_processors/stripe/#setting-up-the-cooperatives-stripe-account"><strong>here</strong></a>. You will not be able to follow the steps in this guide unless your coop has it's own Stripe account.
 </div>
 
 1. [Log in](https://dashboard.stripe.com/login) on the Coop Stripe account.<br>
@@ -46,6 +46,8 @@ If you are here, it means you have already set up your <strong>Coop's Stripe acc
 3. Make sure you choose the right hand option **Create a separate account** in the popup modal.<br>
 
    [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
+
+<span class="badge badge-warning">ALERT:</span><span> Not creating a separate account will make the next steps result in confusing and unexpected behaviour in Stripe. It will also allow the restaurant owner to make changes to your coop's Stripe account!</span>
 
 4. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
 
