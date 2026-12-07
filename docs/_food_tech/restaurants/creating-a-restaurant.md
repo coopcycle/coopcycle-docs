@@ -47,7 +47,7 @@ If you are here, it means you have already set up your <strong>Coop's Stripe acc
 
    [![Sripe Separate Account Add](/assets/images/Create_Separate_Stripe_Account.png)](/assets/images/Create_Separate_Stripe_Account.png){:target="\_blank"}<br>
 
-<span class="badge badge-warning">ALERT:</span><span> Not creating a separate account will make the next steps result in confusing and unexpected behaviour in Stripe. It will also allow the restaurant owner to make changes to your coop's Stripe account!</span>
+<span class="badge badge-warning">ALERT:</span><span> Choosing the wrong option in this step will make the next steps result in confusing and unexpected behaviour in Stripe. It will also allow the restaurant owner to make changes to your coop's Stripe account!</span>
 
 4. In the pop-up write the name of the Restaurant that you want to link to on the platform and click **Create account**.<br>
 
