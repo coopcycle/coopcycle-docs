@@ -91,7 +91,7 @@ Now you can proceed with connecting the Restaurant on CoopCycle to the Restauran
 
 In the Restaurant **Payment** section on CoopCycle click the **Connect with Stripe** button.<br>
 
-[![Stripe](/assets/images/stripeTest.png)](/assets/images/stripeTest.png){:target="\_blank"}
+   [![Stripe](/assets/images/stripeTest.png)](/assets/images/stripeTest.png){:target="\_blank"}
 
 This will open a Stripe website where it will say Sandbox next to your Coop name, this means you are connecting the Stripe account in **TEST** mode.
 You sould see the name of your Coop on that page.
@@ -99,7 +99,7 @@ Most importantly, you should see a list of Restaurants you have setup in CoopCyc
 
 <span class="badge badge-warning">ALERT:</span><span> If you don't see the list of restaurant accounts and instead you are prompted into filling in details of the Restaurant, this means you are not logged in the Coop's Stripe account. Log into your Coop Stripe account and try the step above again.
 
-[![Stripe Choose Resto](/assets/images/Stripe_OAuth.png)](/assets/images/Stripe_OAuth.png){:target="\_blank"}
+   [![Stripe Choose Resto](/assets/images/Stripe_OAuth.png)](/assets/images/Stripe_OAuth.png){:target="\_blank"}
 
 ### Connecting LIVE mode
 
@@ -109,3 +109,8 @@ A very similar Stripe website will open. You will notice that "Sandbox" no longe
 
 If the connection was succesful you will be redirect to the restaurant's account on the platform where you will see the following message in green at the top: **Stripe account connected successfully**.
 
+### Transferring ownership of the Stripe account
+
+Open the Team and security page from the Settings page. Next to the restaurant's user, click on the three dots to open the menu and click on Transfer ownership. You will have to go through some security steps (password, email confirmation, 2FA if you have this setup) to confirm.
+
+   [![Stripe Confirm Ownership Transfer](/assets/images/14-transfer-ownership.jpg)](/assets/images/14-transfer-ownership.jpg){:target="\_blank"}
